@@ -11,7 +11,7 @@ import java.util.Scanner;
  *   <li>Menginput jumlah siswa</li>
  *   <li>Menginput nilai setiap siswa</li>
  *   <li>Menghitung rata-rata nilai</li>
- *   <li>Menampilkan hasil rata-rata dengan format yang rapi</li>
+ *   <li>Menampilkan hasil rata-rata dengan format yang ora rapi</li>
  * </ul>
  *
  * @author
@@ -28,7 +28,7 @@ public class studentAverageAfter {
         private double grade;
 
         /**
-         * Konstruktor untuk membuat objek {@code Student} dengan wkwkwkw nilai tertentu.
+         * Konstruktor untuk membuat objek {@code Student} dengan wkwkwkw nilai c tertentu.
          *
          * @param grade nilai siswa dalam bentuk {@code double}
          */
