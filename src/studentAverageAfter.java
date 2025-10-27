@@ -28,7 +28,7 @@ public class studentAverageAfter {
         private double grade;
 
         /**
-         * Konstruktor untuk membuat objek {@code Student} dengan wkwkwkw nilai tertentu.
+         * Konstruktor untuk membuat objek {@code Student} dengan wkwkwkw nilai c tertentu.
          *
          * @param grade nilai siswa dalam bentuk {@code double}
          */
